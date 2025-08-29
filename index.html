@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestScenarioAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>TestScenarioAI</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#"><span class="icon">&#128187;</span><span>Dashboard</span></a></li>
+                    <li class="active"><a href="#"><span class="icon">&#128220;</span><span>Test Cases</span></a></li>
+                    <li><a href="#"><span class="icon">&#128279;</span><span>Integrations</span></a></li>
+                    <li><a href="#"><span class="icon">&#9881;</span><span>Settings</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="user-profile">
+                    <img src="https://via.placeholder.com/40" alt="User Avatar" class="avatar">
+                    <span>John Doe</span>
+                </div>
+            </header>
+
+            <!-- Generate Section -->
+            <section class="generate-section">
+                <h1>Generate Test Cases</h1>
+                <p class="subtitle">Create test cases and scenarios from user stories, requirements.</p>
+                <div class="content-body">
+                    <div class="form-section">
+                        <label for="user-story">User story</label>
+                        <textarea id="user-story" rows="5" placeholder="Enter user story here...">As a user, I want to reset my password so that I can regain access to my account</textarea>
+                        <button class="generate-btn">Generate</button>
+                    </div>
+                    <div class="test-cases-section">
+                        <h2>Test Cases</h2>
+                        <div class="test-case-category">
+                            <h3>Positive Test Cases</h3>
+                            <ul>
+                                <li>User successfully navigates to the "Forgot password" page.</li>
+                                <li>User receives a password reset email after submitting their registered email address.</li>
+                            </ul>
+                        </div>
+                        <div class="test-case-category">
+                            <h3>Negative Test Cases</h3>
+                            <ul>
+                                <li>User cannot reset password using an unregistered email address.</li>
+                                <li>User account gets locked after multiple failed password reset attempts.</li>
+                            </ul>
+                        </div>
+                        <div class="test-case-category">
+                            <h3>Edge Cases</h3>
+                            <ul>
+                                <li>Password reset email is delayed or fails to send due to email service unavailability.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
